@@ -1,0 +1,39 @@
+# Compiled output
+bin/
+obj/
+build/
+dist/
+*.exe
+*.o
+*.obj
+*.a
+*.dll
+
+# Runtime data and generated reports
+books.dat
+library_report.csv
+*.csv~
+
+# Code::Blocks local state
+*.layout
+*.depend
+*.workspace
+
+# Debugger and compiler artifacts
+*.pdb
+*.ilk
+*.dSYM/
+core
+core.*
+
+# Editor and operating-system files
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Keep the shared VS Code project configuration.
+!.vscode/
+!.vscode/*.json
